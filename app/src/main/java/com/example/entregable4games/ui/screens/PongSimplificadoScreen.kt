@@ -100,17 +100,21 @@ fun PongSimplificadoScreen(navController: NavController) {
                 puntosDer++
                 bolaX = screenWidth / 2f
                 bolaY = screenHeight / 2f
+                rallyActual = 0
+                // Metodos para que la salida y velocidad de la bola sea aletaoria
                 velocidadX = salidaBolaX()
                 velocidadY = salidaBolaY()
-                rallyActual = 0
+                // Metodo para que la dificultad de la CPU cambie en cada punto
                 velocidadCPU = nivelCpu()
             } else if (bolaX > screenWidth) {
                 puntosIzq++
                 bolaX = screenWidth / 2f
                 bolaY = screenHeight / 2f
+                rallyActual = 0
+                // Metodos para que la salida y velocidad de la bola sea aletaoria
                 velocidadX = salidaBolaX()
                 velocidadY = salidaBolaY()
-                rallyActual = 0
+                // Lo mismo que lo de arriba
                 velocidadCPU = nivelCpu()
             }
 
